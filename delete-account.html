@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account &amp; Data Deletion — OneHealth PayShield | Nuyati a Divine Healthcare LLP</title>
+  <meta name="description" content="Official Google Play Account & Data Deletion instructions for OneHealth PayShield (com.nuyati.payshield) by Nuyati a Divine Healthcare LLP." />
+  <style>
+    :root {
+      --bg: #121621;
+      --card: rgba(24, 32, 50, 0.78);
+      --surface: rgba(14, 35, 74, 0.72);
+      --gold: #eac872;
+      --gold-soft: rgba(234, 200, 114, 0.35);
+      --emerald: #10b981;
+      --danger: #ef4444;
+      --text: #fbfbfd;
+      --muted: #b8c2d6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 56% 10%, rgba(246, 220, 140, 0.16), transparent 45%),
+        radial-gradient(circle at 88% 42%, rgba(70, 194, 232, 0.14), transparent 50%),
+        radial-gradient(circle at 14% 68%, rgba(244, 169, 199, 0.12), transparent 50%),
+        radial-gradient(circle at 8% 12%, rgba(13, 37, 87, 0.35), transparent 40%);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      background: var(--card);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid var(--gold-soft);
+      border-radius: 22px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .badge {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      background: rgba(239, 68, 68, 0.16);
+      border: 1px solid rgba(239, 68, 68, 0.45);
+      color: #fca5a5;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(25px, 4vw, 33px);
+      line-height: 1.2;
+      background: linear-gradient(90deg, #fff6d6 0%, #f0ca67 55%, #d4a438 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .meta {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .meta strong { color: var(--text); }
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      color: #0a0d14;
+      background: linear-gradient(135deg, #fff3c4, #eac872);
+    }
+    .nav-btn.secondary {
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--gold-soft);
+    }
+    section {
+      background: var(--card);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(234, 200, 114, 0.22);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 19px;
+      color: var(--gold);
+    }
+    p { margin: 0 0 10px; color: var(--muted); font-size: 14.5px; }
+    ol, ul { margin: 8px 0 12px; padding-left: 20px; color: var(--muted); font-size: 14.5px; }
+    li { margin-bottom: 7px; }
+    li strong { color: var(--text); }
+    .steps-box {
+      background: rgba(14, 35, 74, 0.55);
+      border: 1px solid var(--gold-soft);
+      border-radius: 14px;
+      padding: 16px 18px;
+      margin: 12px 0;
+    }
+    .callout {
+      background: rgba(16, 185, 129, 0.10);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      border-radius: 12px;
+      padding: 13px 15px;
+      color: #d1fae5;
+      font-size: 13.8px;
+      margin: 12px 0;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 6px;
+      font-size: 13.5px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      vertical-align: top;
+    }
+    th {
+      color: var(--gold);
+      font-weight: 700;
+      background: rgba(14, 35, 74, 0.55);
+    }
+    td { color: var(--muted); }
+    .form-card {
+      background: rgba(11, 18, 34, 0.72);
+      border: 1px solid rgba(234, 200, 114, 0.28);
+      border-radius: 14px;
+      padding: 18px;
+      margin-top: 12px;
+    }
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 6px;
+    }
+    input, select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(234, 200, 114, 0.32);
+      background: rgba(18, 22, 33, 0.9);
+      color: var(--text);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+    button.danger-btn {
+      width: 100%;
+      padding: 12px 16px;
+      border: none;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #ffffff;
+      background: linear-gradient(135deg, #dc2626, #ef4444);
+      cursor: pointer;
+    }
+    button.danger-btn:hover { opacity: 0.94; }
+    .helper-note {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 8px;
+      margin-bottom: 0;
+    }
+    a { color: var(--gold); }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid rgba(234, 200, 114, 0.2);
+    }
+    @media (max-width: 600px) {
+      .hero, section { padding: 18px 16px; }
+      th, td { padding: 8px 6px; font-size: 12.8px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="badge">GOOGLE PLAY DATA SAFETY &amp; DPDP ACT COMPLIANCE</div>
+      <h1>OneHealth PayShield — Account &amp; Data Deletion</h1>
+      <p class="meta">
+        <strong>Developer / Legal Entity:</strong> Nuyati a Divine Healthcare LLP<br />
+        <strong>Application:</strong> OneHealth PayShield (<code>com.nuyati.payshield</code>)<br />
+        <strong>Effective Date:</strong> 20 December 2026
+      </p>
+      <div class="pill-row">
+        <a class="nav-btn secondary" href="privacy.html">Read Full Privacy Policy</a>
+        <a class="nav-btn" href="#web-request">Submit Web Deletion Request</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>1. Instant Deletion Inside the App (Recommended — Zero Wait)</h2>
+      <p>
+        Because OneHealth PayShield operates on a <strong>100% on-device zero-knowledge architecture</strong>, all
+        clinical telemetry, health spend logs, receipts, and profile settings live exclusively on your phone. You can
+        permanently erase everything immediately without waiting for manual support:
+      </p>
+      <div class="steps-box">
+        <ol style="margin: 0;">
+          <li>Open <strong>OneHealth PayShield</strong> on your Android device.</li>
+          <li>Tap the <strong>Profile</strong> tab in the bottom navigation bar.</li>
+          <li>Scroll to the <strong>Legal &amp; Account Deletion</strong> card.</li>
+          <li>Tap the red <strong>Delete Account &amp; All Local Data</strong> button.</li>
+          <li>Confirm <strong>Delete Permanently</strong> in the dialog. All local databases, preferences, receipts, and sign-in state are wiped instantly.</li>
+        </ol>
+      </div>
+      <div class="callout">
+        <strong>Partial Data Clear Option:</strong> If you want to erase only your UPI health telemetry, receipts, and
+        Shield Coins while staying signed in, tap <strong>Clear Local Vault</strong> in the <em>Privacy &amp; UPI Controls</em>
+        card on the Profile screen (protected by Fingerprint/Face Unlock or your 4-Digit Master PIN).
+      </div>
+    </section>
+
+    <section id="web-request">
+      <h2>2. Request Deletion Without the App Installed (Web / Email)</h2>
+      <p>
+        If you have already uninstalled OneHealth PayShield (uninstalling Android automatically deletes the app’s private
+        on-device Room database and DataStore files) and also wish to confirm erasure of any support emails, corporate
+        pilot records, or optional cloud authentication records associated with your email address, use the request helper
+        below or email <a href="mailto:support@nuyatihealthcare.com">support@nuyatihealthcare.com</a> directly.
+      </p>
+
+      <div class="form-card">
+        <label for="userEmail">Registered Email Address</label>
+        <input id="userEmail" type="email" placeholder="you@example.com" autocomplete="email" />
+
+        <label for="deleteScope">Deletion Scope</label>
+        <select id="deleteScope">
+          <option value="Full Account &amp; All Associated Data Deletion">Delete entire account &amp; all associated data</option>
+          <option value="Corporate Wellness Pass Unlink &amp; Telemetry Deletion Only">Delete associated records / unlink corporate pass only</option>
+        </select>
+
+        <button class="danger-btn" type="button" onclick="openDeletionEmail()">
+          Generate Verified Deletion Request Email
+        </button>
+        <p class="helper-note" id="formStatus">
+          Opens your email client addressed to <strong>support@nuyatihealthcare.com</strong>. Requests are verified and
+          completed within <strong>72 hours</strong> (maximum 7 business days).
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. What Data Is Deleted vs. Retained</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Action on Deletion</th>
+            <th>Retention Period</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>UPI Health Telemetry &amp; 5-Domain Risk Logs</strong></td>
+            <td>Permanently deleted from on-device Room WAL database.</td>
+            <td>0 days (Immediate)</td>
+          </tr>
+          <tr>
+            <td><strong>OPD / Section 80D Spend &amp; Clinician A4 PDF Cache</strong></td>
+            <td>Permanently deleted from private app storage.</td>
+            <td>0 days (Immediate)</td>
+          </tr>
+          <tr>
+            <td><strong>Sign-In Session, Display Name, Email, ABHA ID &amp; Sandbox Keys</strong></td>
+            <td>Permanently cleared from DataStore preferences.</td>
+            <td>0 days (Immediate)</td>
+          </tr>
+          <tr>
+            <td><strong>Corporate Wellness Pass, Shield Coins Ledger &amp; Master PIN Hash</strong></td>
+            <td>Permanently deleted from on-device database &amp; preferences.</td>
+            <td>0 days (Immediate)</td>
+          </tr>
+          <tr>
+            <td><strong>Raw Banking Alerts, Account Numbers, Personal SMS / WhatsApp</strong></td>
+            <td>Never collected or uploaded to cloud servers at any time.</td>
+            <td>Not applicable (Never collected)</td>
+          </tr>
+          <tr>
+            <td><strong>Google Play Billing Purchase Records / Statutory Tax Invoices</strong></td>
+            <td>Google Play transaction history is managed by Google LLC per Google Play Billing policies; if a separate B2B GST invoice was issued, statutory tax records are retained solely as required under Indian tax law.</td>
+            <td>Statutory legal period only</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <h2>4. Support &amp; Grievance Officer Contact</h2>
+      <p>
+        <strong>Nuyati a Divine Healthcare LLP</strong><br />
+        Email: <a href="mailto:support@nuyatihealthcare.com">support@nuyatihealthcare.com</a><br />
+        Subject Line: <code>PayShield Account &amp; Data Deletion Request</code>
+      </p>
+    </section>
+
+    <footer>
+      &copy; 2026 Nuyati a Divine Healthcare LLP. All rights reserved. &nbsp;•&nbsp;
+      <a href="privacy.html">Privacy Policy</a> &nbsp;•&nbsp;
+      <a href="delete-account.html">Account &amp; Data Deletion</a>
+    </footer>
+  </main>
+
+  <script>
+    function openDeletionEmail() {
+      var emailInput = document.getElementById("userEmail").value.trim();
+      var scope = document.getElementById("deleteScope").value;
+      var status = document.getElementById("formStatus");
+      if (!emailInput || emailInput.indexOf("@") === -1) {
+        status.textContent = "Please enter the email address associated with your OneHealth PayShield account.";
+        status.style.color = "#fca5a5";
+        return;
+      }
+      var subject = encodeURIComponent("PayShield Account & Data Deletion Request");
+      var body = encodeURIComponent(
+        "Hello Nuyati a Divine Healthcare LLP Privacy Team,\n\n" +
+        "Please process the following request for OneHealth PayShield (com.nuyati.payshield):\n" +
+        "- Registered Email: " + emailInput + "\n" +
+        "- Requested Action: " + scope + "\n\n" +
+        "Please confirm once deletion is complete.\n"
+      );
+      status.textContent = "Opening your email client to send your verified deletion request to support@nuyatihealthcare.com...";
+      status.style.color = "#d1fae5";
+      window.location.href = "mailto:support@nuyatihealthcare.com?subject=" + subject + "&body=" + body;
+    }
+  </script>
+</body>
+</html>
